@@ -8,7 +8,7 @@
 
 # Pinned by digest (the multi-arch index) so builds are reproducible; Renovate
 # bumps the tag and digest together.
-FROM eclipse-temurin:25-jre-noble@sha256:3c184a1bcc28711518a1b018ad7440d9f79b52150e37829364e8cb0d9ed13ef0
+FROM eclipse-temurin:25-jre-noble@sha256:4d4dcd22a86e89648ddee73ca484ae307df38d26c33a7475fe0b0458d2da2c0e
 
 ARG MINECRAFT_VERSION=26.3
 
